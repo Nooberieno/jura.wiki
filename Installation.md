@@ -1,4 +1,4 @@
-This page is currently being worked on and is not up to date
+# This page is currently being worked on and is not up to date
 
 # Installation Guide Non-Arch Linux
 Clone the repository and open the folder in the terminal.
