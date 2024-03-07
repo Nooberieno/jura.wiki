@@ -1,4 +1,4 @@
-# this page is currently being worked on and is not up to date
+# This page is currently being worked on and is not up to date
 
 # Usage(applies to the latest version)
 Type ./jura "filename" note that this only works in the folder the binary is located in. to change this behaviour download jura from the AUR or follow the Extra Setup guide.
