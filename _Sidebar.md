@@ -1,0 +1,7 @@
+[home](https://github.com/Nooberieno/jura/wiki)  
+[features](https://github.com/Nooberieno/jura/wiki/Features)  
+[installation and updates](https://github.com/Nooberieno/jura/wiki/Installation-and-updates)  
+[how to use jura](https://github.com/Nooberieno/jura/wiki/How-to-use-jura)  
+[commands](https://github.com/Nooberieno/jura/wiki/Commands)  
+[configuration](https://github.com/Nooberieno/jura/wiki/Configuration)  
+[version history](https://github.com/Nooberieno/jura/wiki/Version-history)  
