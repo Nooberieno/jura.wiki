@@ -20,4 +20,4 @@ jura is named after the jurassic time period
 this is because this was the time period where salamander-like creatures orignated from, namely the [Karaurus sharovi](https://en.wikipedia.org/wiki/Karaurus)
 
 # Developer
-currently this wiki and the jura repository are maintained exclusively by me, [Nooberieno](https://github.com/Nooberieno)
+currently this wiki and the jura repository are maintained and developed exclusively by me, [Nooberieno](https://github.com/Nooberieno)
