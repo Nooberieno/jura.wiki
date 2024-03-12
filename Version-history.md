@@ -1,4 +1,3 @@
-# This page is currently being worked and not up to date  
 # This page contains the history of all the versions of jura in chronological order  
 
 # Version 1
