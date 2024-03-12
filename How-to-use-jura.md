@@ -32,6 +32,7 @@ an example can be seen below
 
 ## keybinds
 jura uses keybinds that are more approachable for beginners when compared to similar programs (nano, vim)
+***
 Ctrl + S to save or save as (if no file was openend)   
 ***
 Ctrl + F to search/find  
