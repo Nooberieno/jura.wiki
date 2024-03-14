@@ -9,7 +9,7 @@ if you are unsure about installing jura, then you might want to refer to the wik
 if there is anything missing please report it on the [issues page as missing documentation](https://github.com/Nooberieno/jura/issues/new?assignees=&labels=documentation&projects=&template=missing-or-incorrect-documentation.md&title=)
 
 # What is jura
-jura is a small lightweight terminal text editor made for quickly editing files from the terminal
+jura is a small lightweight terminal text editor made for quickly editing files from the terminal  
 jura was designed to be minimal and simple to use for people who are new to the terminal
 
 below is an example of how jura might be used  
