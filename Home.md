@@ -10,7 +10,7 @@ if there is anything missing please report it on the [issues page as missing doc
 
 # What is jura
 jura is a small lightweight terminal text editor made for quickly editing files from the terminal
-jura was designed to be an alternative/replacement for programs like nano, pico and vi/vim
+jura was designed to be minimal and simple to use for people who are new to the terminal
 
 below is an example of how jura might be used  
 [![asciicast](https://asciinema.org/a/645939.svg)](https://asciinema.org/a/645939)
@@ -21,3 +21,7 @@ this is because this was the time period where salamander-like creatures orignat
 
 # Developer
 currently this wiki and the jura repository are maintained and developed exclusively by me, [Nooberieno](https://github.com/Nooberieno)
+
+# Inspiration
+jura was mostly inspired by [nano](https://www.nano-editor.org/)  
+the keybinds were made to align with keybinds that other populair programs use, such as [Code-OSS](https://github.com/microsoft/vscode) and [GIMP](https://www.gimp.org/)
